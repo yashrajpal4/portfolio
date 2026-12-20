@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'Kanit', sans-serif; color: #d7e2ea; background: #0c0c0c; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; margin: 0; background: #0c0c0c; }
+body { overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+.hero-heading { background: linear-gradient(180deg, #646973 0%, #bbccd7 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.soft-grid { background-image: linear-gradient(rgba(215,226,234,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(215,226,234,.045) 1px, transparent 1px); background-size: 48px 48px; }
+.grain { position: relative; }
+.grain::after { content: ''; pointer-events: none; position: absolute; inset: 0; opacity: .08; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E"); mix-blend-mode: soft-light; }
+.hero-orbit { animation: orbit 16s linear infinite; border: 1px solid rgba(215,226,234,.18); border-radius: 999px; height: min(64vw, 760px); left: 50%; pointer-events: none; position: absolute; top: 46%; transform: translate(-50%, -50%) rotate(18deg); width: min(64vw, 760px); }
+.hero-orbit::before { background: #b600a8; border-radius: 999px; box-shadow: 0 0 40px 12px rgba(182,0,168,.35); content: ''; height: 10px; left: 14%; position: absolute; top: 16%; width: 10px; }
+.hero-orbit::after { background: #d7e2ea; border-radius: 999px; box-shadow: 0 0 30px 8px rgba(215,226,234,.35); content: ''; height: 6px; right: 18%; position: absolute; bottom: 19%; width: 6px; }
+.hero-glow { background: radial-gradient(circle, rgba(182,0,168,.23), transparent 68%); filter: blur(10px); height: 52vw; left: 50%; pointer-events: none; position: absolute; top: 42%; transform: translate(-50%,-50%); width: 52vw; }
+.vertical-label { writing-mode: vertical-rl; }
+.section-kicker { align-items: center; display: flex; gap: 12px; letter-spacing: .25em; }
+.section-kicker::before { background: currentColor; content: ''; height: 1px; opacity: .45; width: 46px; }
+@keyframes orbit { from { transform: translate(-50%, -50%) rotate(18deg); } to { transform: translate(-50%, -50%) rotate(378deg); } }
+::selection { background: #d7e2ea; color: #0c0c0c; }
